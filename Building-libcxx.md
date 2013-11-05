@@ -36,7 +36,13 @@ _install/custom_libcxx/lib/libc++.a
 
 ### Build example
 ```bash
+> cd ${POLLY_ROOT}/examples/00-link-custom-libcxx
+> mkdir _builds/make-debug
+> (cd _builds/make-debug && rm -rf * && cmake -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/CustomLibcxx.cmake -DCMAKE_BUILD_TYPE=Debug -DLibcxx_USE_STATIC_LIBS=ON ../.. && make VERBOSE=1)
+```
+```bash
 > (cd _builds/ && rm -rf * && cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/CustomLibcxx.cmake -DLibcxx_USE_STATIC_LIBS=ON .. && make VERBOSE=1)
+/usr/bin/c++ ... /.../llvm/libcxx/_install/custom_libcxx/lib/libc++d.a /usr/lib/libc++abi.dylib
 ```
 
 ```bash
