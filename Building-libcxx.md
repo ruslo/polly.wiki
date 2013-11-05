@@ -7,6 +7,8 @@ Download `libcxx`, `polly` and `sugar` sources (can be done in one step using [g
 > git submodule foreach 'git checkout master && git pull'
 # remember polly directory to reduce some typing job
 > export POLLY_ROOT=`pwd`/polly
+# example use this environment variable
+> export SUGAR_ROOT=`pwd`/sugar
 # build libcxx
 > cd llvm/libcxx
 > mkdir _builds
