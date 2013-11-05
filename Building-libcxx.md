@@ -40,3 +40,11 @@ _install/custom_libcxx/lib/libc++.a
 ```bash
 /usr/bin/c++ ... /.../llvm/libcxx/_install/custom_libcxx/lib/libc++d.a /usr/lib/libc++abi.dylib
 ```
+
+```bash
+> (cd _builds/ && rm -rf * && cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/CustomLibcxx.cmake -DLibcxx_USE_STATIC_LIBS=ON .. && make VERBOSE=1)
+```
+
+```bash
+/usr/bin/c++ ... /.../llvm/libcxx/_install/custom_libcxx/lib/libc++.a /usr/lib/libc++abi.dylib
+```
