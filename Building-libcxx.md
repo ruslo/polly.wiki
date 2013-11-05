@@ -1,8 +1,8 @@
-Download `libcxx` and `polly` sources (can be done in one step using [gitenv](https://github.com/ruslo/gitenv)):
+Download `libcxx`, `polly` and `sugar` sources (can be done in one step using [gitenv](https://github.com/ruslo/gitenv)):
 ```bash
 > git clone https://github.com/ruslo/gitenv
 > cd gitenv
-> git submodule update --init llvm/libcxx polly
+> git submodule update --init llvm/libcxx polly sugar
 # update submodules
 > git submodule foreach 'git checkout master && git pull'
 # remember polly directory to reduce some typing job
