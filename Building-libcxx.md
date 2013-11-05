@@ -64,5 +64,7 @@ Same with release:
 `Libcxx_LIBRARY_DEBUG` and `Libcxx_LIBRARY_RELEASE` variables can be used to link library explicitly.
 * `Libcxx_LIBRARIES` variable hold two libraries: `libc++` and `libc++abi`. `Libcxx_LIBRARY` and `LibcxxAbi_LIBRARY` variables can be used to link libraries explicitly.
 * `Libcxx_USE_STATIC_LIBS` can be used to choose shared or static version (similar to [Boost_USE_STATIC_LIBS][1])
+* path to custom `libcxx` found automatically by loading [gitenv/paths.cmake][2] file. Otherwise `LIBCXX_ROOT` variable need to be setted manually.
 
 [1]: http://www.cmake.org/cmake/help/v2.8.12/cmake.html#module:FindBoost
+[2]: https://github.com/ruslo/gitenv/blob/master/gitenv/paths.cmake
