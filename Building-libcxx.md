@@ -24,7 +24,7 @@ Building debug static version:
 _install/custom_libcxx/lib/libc++d.a
 ```
 
-Release:
+Release (**new flag**: -DLIBCXX_ENABLE_ASSERTIONS=OFF):
 ```bash
 > (cd _builds/ && rm -rf && cmake -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/CustomLibcxx.cmake -DLIBCXX_ENABLE_SHARED=OFF -DLIBCXX_ENABLE_ASSERTIONS=OFF -DCMAKE_BUILD_TYPE=Release .. && make VERBOSE=1 install)
 ...
