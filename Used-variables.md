@@ -2,6 +2,10 @@
 Name of a toolchain that is used.
 ### POLLY_TOOLCHAIN_TAG
 Install directory tag.
+### POLLY_STATUS_PRINT
+Option with default value `TRUE`. If this variable is set to `TRUE` process information will be printed.
+### POLLY_STATUS_DEBUG
+Option with default value `FALSE`. Works like `POLLY_STATUS_PRINT` (more verbose).
 ### CUSTOM_LIBCXX_LIBRARY_LOCATION
 Setted by `CustomLibcxx.cmake` toolchain. If this variable is `TRUE`, you need to find libcxx yourself:
 ```cmake
