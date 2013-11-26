@@ -19,10 +19,10 @@ Building debug static version (*Note*: `CMAKE_DEBUG_POSTFIX`):
 > cd _builds/make-debug
 > cmake -DCMAKE_INSTALL_PREFIX=${LIBCXX_ROOT} -DLIBCXX_ENABLE_SHARED=OFF -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../..
 > make VERBOSE=1 install
-> cd ../..
 ...
 /usr/bin/c++ ... -D_DEBUG -D_LIBCPP_BUILD_STATIC ...
 ...
+> cd ../..
 > ls Install/lib/libc++d.a 
 Install/lib/libc++d.a
 ```
@@ -33,10 +33,10 @@ Release (*Note*: `LIBCXX_ENABLE_ASSERTIONS`):
 > cd _builds/make-release
 > cmake -DCMAKE_INSTALL_PREFIX=${LIBCXX_ROOT} -DLIBCXX_ENABLE_SHARED=OFF -DLIBCXX_ENABLE_ASSERTIONS=OFF -DCMAKE_BUILD_TYPE=Release ../..
 > make VERBOSE=1 install
-> cd ../..
 ...
 /usr/bin/c++ ... -O3 -DNDEBUG ...
 ...
+> cd ../..
 > ls Install/lib/libc++.a 
 Install/lib/libc++.a
 ```
