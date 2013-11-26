@@ -75,7 +75,7 @@ Same with release:
 **Note that**:
 * `Libcxx_LIBRARIES` variable holds two version of library: debug(libc++d.a) and release(libc++.a). If `target_link_libraries` cmake function is used to link, corresponding version will be automatically selected.
 `Libcxx_LIBRARY_DEBUG` and `Libcxx_LIBRARY_RELEASE` variables can be used to link library explicitly.
-* `Libcxx_LIBRARIES` variable hold two libraries: `libc++` and `libc++abi`. `Libcxx_LIBRARY` and `LibcxxAbi_LIBRARY` variables can be used to link libraries explicitly.
+* `Libcxx_LIBRARIES` variable holds two libraries: `libc++` and `libc++abi`. `Libcxx_LIBRARY` and `LibcxxAbi_LIBRARY` variables can be used to link libraries explicitly.
 * `Libcxx_USE_STATIC_LIBS` can be used to choose shared or static version (similar to [Boost_USE_STATIC_LIBS][1])
 
 [1]: http://www.cmake.org/cmake/help/v2.8.12/cmake.html#module:FindBoost
