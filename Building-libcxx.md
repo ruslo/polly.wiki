@@ -42,12 +42,12 @@ Install/lib/libc++.a
 ```
 
 ### Build example
-`CustomLibcxx.cmake` toolchain file can be used with `CMAKE_BUILD_TYPE` to link target to custom debug `libcxx` (*Note*: environment variable `LIBCXX_ROOT` used to detect both `libc++` libraries): 
+`custom_libcxx.cmake` toolchain file can be used with `CMAKE_BUILD_TYPE` to link target to custom debug `libcxx` (*Note*: environment variable `LIBCXX_ROOT` used to detect both `libc++` libraries): 
 ```bash
 > cd ${POLLY_ROOT}/examples/01-executable
 > mkdir -p _builds/make-debug
 > cd _builds/make-debug
-> cmake -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/CustomLibcxx.cmake -DCMAKE_BUILD_TYPE=Debug -DLibcxx_USE_STATIC_LIBS=ON ../..
+> cmake -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/custom_libcxx.cmake -DCMAKE_BUILD_TYPE=Debug -DLibcxx_USE_STATIC_LIBS=ON ../..
 > make VERBOSE=1
 /usr/bin/c++ ... /.../llvm/libcxx/Install/lib/libc++d.a /usr/lib/libc++abi.dylib
 ```
@@ -57,7 +57,7 @@ Same with release:
 > cd ${POLLY_ROOT}/examples/01-executable
 > mkdir -p _builds/make-release
 > cd _builds/make-release
-> cmake -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/CustomLibcxx.cmake -DCMAKE_BUILD_TYPE=Release -DLibcxx_USE_STATIC_LIBS=ON ../..
+> cmake -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/custom_libcxx.cmake -DCMAKE_BUILD_TYPE=Release -DLibcxx_USE_STATIC_LIBS=ON ../..
 > make VERBOSE=1
 /usr/bin/c++ ... /.../llvm/libcxx/Install/lib/libc++.a /usr/lib/libc++abi.dylib
 ```
@@ -67,7 +67,7 @@ Same with release:
 > cd ${POLLY_ROOT}/examples/01-executable
 > mkdir -p _builds/make-default
 > cd _builds/make-default
-> cmake -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/Default.cmake ../..
+> cmake -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/default.cmake ../..
 > make VERBOSE=1
 /usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/simple_bin.dir/main.cpp.o -o simple_bin
 ```
