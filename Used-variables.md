@@ -1,7 +1,9 @@
 ### POLLY_TOOLCHAIN_NAME
 Name of a toolchain that is used.
 ### POLLY_TOOLCHAIN_TAG
-Install directory tag.
+Toolchain tag. *Can* be used to modify install directory. Coincide with toolchain name file.
+
+*Example*: `libcxx.cmake` toolchain define tag as `set(POLLY_TOOLCHAIN_TAG libcxx)`
 ### POLLY_STATUS_PRINT
 Option with default value `TRUE`. If this variable is set to `TRUE` process information will be printed.
 ### POLLY_STATUS_DEBUG
