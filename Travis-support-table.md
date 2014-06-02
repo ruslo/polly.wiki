@@ -5,19 +5,19 @@
 -------------------|---------|------
   default          | **YES** |
   libcxx           | **YES** |
-  clang_libstdcxx  |         |
-  custom_libcxx    | |
-  xcode            | |
-  gcc              | |
-  gcc48            | |
+  clang_libstdcxx  | **YES** |
+  custom_libcxx    | *no*    | Libcxx installation needed (TODO hunter?)
+  xcode            | **YES** |
+  gcc              | **YES** |
+  gcc48            | **YES** |
   ios              | *no*    | need to install developer sertificate (use `ios-nocodesign`)
   ios-i386-armv7   | *no*    | need to install developer sertificate (use `ios-nocodesign`)
   ios-nocodesign   | **YES** |
-  analyze          | |
-  sanitize_address | |
-  sanitize_leak    | |
-  sanitize_memory  | |
-  sanitize_thread  | |
+  analyze          | **YES** |
+  sanitize_address | **YES** |
+  sanitize_leak    | *no*    | [linux only](http://clang.llvm.org/docs/LeakSanitizer.html)
+  sanitize_memory  | *no*    | [linux only](http://clang.llvm.org/docs/MemorySanitizer.html)
+  sanitize_thread  | *no*    | [linux only](http://clang.llvm.org/docs/ThreadSanitizer.html)
 
 ### Linux
 
