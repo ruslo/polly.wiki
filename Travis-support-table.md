@@ -1,6 +1,6 @@
 * https://github.com/travis-ci-tester/toolchain-table
 
-### Linux
+### Mac OS X
   name             | support | notes
 -------------------|---------|------
   default          | **YES** |
@@ -19,7 +19,7 @@
   sanitize_memory  | |
   sanitize_thread  | |
 
-### Mac
+### Linux
 
   name             | support | notes
 -------------------|---------|------
