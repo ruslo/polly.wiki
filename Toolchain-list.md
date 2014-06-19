@@ -9,7 +9,7 @@
 * [gcc48](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc48)
 * iOS
  * [ios](https://github.com/ruslo/polly/wiki/Toolchain-list#ios)
- * [ios-i386-armv7](hhttps://github.com/ruslo/polly/wiki/Toolchain-list#ios-i386-armv7)
+ * [ios-i386-armv7](https://github.com/ruslo/polly/wiki/Toolchain-list#ios-i386-armv7)
  * [ios-nocodesign](https://github.com/ruslo/polly/wiki/Toolchain-list#ios-nocodesign)
 * Clang tools
  * [analyze](https://github.com/ruslo/polly/wiki/Toolchain-list#analyze)
