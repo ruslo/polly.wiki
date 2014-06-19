@@ -1,22 +1,22 @@
 ## Toolchains
 
 * [default](https://github.com/ruslo/polly/wiki/Toolchain-list#default)
-* [libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list##libcxx)
-* [clang_libstdcxx](https://github.com/ruslo/polly/wiki/Toolchain-list##clang_libstdcxx)
-* [custom_libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list##custom_libcxx)
-* [xcode](https://github.com/ruslo/polly/wiki/Toolchain-list##xcode)
-* [gcc](https://github.com/ruslo/polly/wiki/Toolchain-list##gcc)
-* [gcc48](https://github.com/ruslo/polly/wiki/Toolchain-list##gcc48)
+* [libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#libcxx)
+* [clang_libstdcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#clang_libstdcxx)
+* [custom_libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#custom_libcxx)
+* [xcode](https://github.com/ruslo/polly/wiki/Toolchain-list#xcode)
+* [gcc](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc)
+* [gcc48](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc48)
 * iOS
- * [ios](https://github.com/ruslo/polly/wiki/Toolchain-list##ios)
- * [ios-i386-armv7](hhttps://github.com/ruslo/polly/wiki/Toolchain-list##ios-i386-armv7)
- * [ios-nocodesign](https://github.com/ruslo/polly/wiki/Toolchain-list##ios-nocodesign)
+ * [ios](https://github.com/ruslo/polly/wiki/Toolchain-list#ios)
+ * [ios-i386-armv7](hhttps://github.com/ruslo/polly/wiki/Toolchain-list#ios-i386-armv7)
+ * [ios-nocodesign](https://github.com/ruslo/polly/wiki/Toolchain-list#ios-nocodesign)
 * Clang tools
- * [analyze](https://github.com/ruslo/polly/wiki/Toolchain-list##analyze)
- * [sanitize_address](https://github.com/ruslo/polly/wiki/Toolchain-list##sanitize_address)
- * [sanitize_leak](https://github.com/ruslo/polly/wiki/Toolchain-list##sanitize_leak)
- * [sanitize_memory](https://github.com/ruslo/polly/wiki/Toolchain-list##sanitize_memory)
- * [sanitize_thread](https://github.com/ruslo/polly/wiki/Toolchain-list##sanitize_thread)
+ * [analyze](https://github.com/ruslo/polly/wiki/Toolchain-list#analyze)
+ * [sanitize_address](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize_address)
+ * [sanitize_leak](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize_leak)
+ * [sanitize_memory](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize_memory)
+ * [sanitize_thread](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize_thread)
 
 ## Toolchains
 ### utilities/polly_common.cmake
