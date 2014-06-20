@@ -24,11 +24,11 @@
   name             | support | notes
 -------------------|---------|------
   default          | **YES** |
-  libcxx           | **YES** |
+  libcxx           | *no*    | https://github.com/travis-ci-tester/travis-test-clang-with-libcxx
   clang_libstdcxx  | **YES** |
   custom_libcxx    | *no*    | Libcxx installation needed (TODO hunter?)
   xcode            | *no*    | Mac OS X only
-  gcc              | **YES** |
+  gcc              | *no* | https://github.com/travis-ci-tester/travis-test-gcc-cxx-11
   gcc48            | **YES** |
   ios              | *no*    | Mac OS X only
   ios-i386-armv7   | *no*    | Mac OS X only
