@@ -1,6 +1,6 @@
 * https://github.com/travis-ci-tester/toolchain-table
 
-### Mac OS X (TODO)
+### Mac OS X
   name             | support | notes
 -------------------|---------|------
   default          | **YES** |
