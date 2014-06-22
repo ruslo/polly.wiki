@@ -36,5 +36,5 @@
   analyze          | **YES** |
   sanitize_address | **YES** |
   sanitize_leak    | **YES** |
-  sanitize_memory  | **YES** |
+  sanitize_memory  | *no* | https://github.com/travis-ci-tester/travis-test-linux-clang-memory-sanitizer
   sanitize_thread  | **YES** |
