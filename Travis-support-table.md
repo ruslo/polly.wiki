@@ -14,7 +14,7 @@
   ios-i386-armv7   | *no*    | need to install developer sertificate (use `ios-nocodesign`)
   ios-nocodesign   | **YES** |
   analyze          | **YES** |
-  sanitize_address | **YES** |
+  sanitize_address | *no*    | https://github.com/travis-ci-tester/travis-test-mac-clang-address-sanitizer (Need to build clang from sources)
   sanitize_leak    | *no*    | [linux only](http://clang.llvm.org/docs/LeakSanitizer.html)
   sanitize_memory  | *no*    | [linux only](http://clang.llvm.org/docs/MemorySanitizer.html)
   sanitize_thread  | *no*    | [linux only](http://clang.llvm.org/docs/ThreadSanitizer.html)
