@@ -142,3 +142,17 @@ Additionally:
 * http://clang.llvm.org/docs/ThreadSanitizer.html
 * Detect data races
 * Linux
+
+### vs-12-2013-win64
+
+* Name `Visual Studio 12 2013 Win64`
+
+### vs-12-2013
+
+* Name `Visual Studio 12 2013`
+
+### cygwin
+
+* Name `cygwin / gcc / c++11 support`
+* Set `CMAKE_C{XX}_COMPILER` to `gcc`
+* Add `CMAKE_CXX_FLAGS`: `-std=c++11` `-U__STRICT_ANSI__`
