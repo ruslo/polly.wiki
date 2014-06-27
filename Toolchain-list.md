@@ -115,7 +115,6 @@ Additionally:
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-fsanitize=address`, `-g`
 * Set `CMAKE_CXX_FLAGS_RELEASE` to `-O1`
-* Set `HUNTER_DISABLE_SHARED_LIBS` to `YES`
 * Check: out of bound, use after free, double free, invalid free
 * http://clang.llvm.org/docs/AddressSanitizer.html
 * Linux, Mac
