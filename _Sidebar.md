@@ -1,4 +1,5 @@
 * [toolchains](https://github.com/ruslo/polly/wiki/Toolchain-list)
+* [jenkins](https://github.com/ruslo/polly/wiki/Jenkins)
 * [travis table](https://github.com/ruslo/polly/wiki/Travis-support-table)
 * [coding style](https://github.com/ruslo/0/wiki/CMake)
 * [build libcxx](https://github.com/ruslo/polly/wiki/Building-libcxx)
