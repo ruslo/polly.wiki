@@ -15,3 +15,8 @@ tarfile.open(fileobj=StringIO(urllib2.urlopen(url).read())).extractall()
 script = os.path.join(os.getcwd(), 'polly-{}'.format(ver), 'bin', 'jenkins.py')
 imp.load_source('jenkins', script).run()
 ```
+
+### CMake install
+```bash
+build.py --install --toolchain default --config Release --fwd "CMAKE_USE_SYSTEM_CURL=YES"
+```
