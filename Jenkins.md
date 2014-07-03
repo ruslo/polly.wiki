@@ -32,3 +32,43 @@ imp.load_source('jenkins', script).run()
 ```bash
 build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_USE_SYSTEM_CURL=YES"
 ```
+
+### Combination filter
+```
+(
+    label=="mac" && (
+        TLC=="analyze" ||
+        TLC=="clang_libstdcxx" ||
+        TLC=="default" ||
+        TLC=="gcc" ||
+        TLC=="ios" ||
+        TLC=="libcxx" ||
+        TLC=="sanitize_address" ||
+        TLC=="xcode"
+    )
+)
+||
+(
+    label=="linux" && (
+        TLC=="analyze" ||
+        TLC=="clang_libstdcxx" ||
+        TLC=="default" ||
+        TLC=="gcc" ||
+        TLC=="sanitize_address" ||
+        TLC=="sanitize_leak" ||
+        TLC=="sanitize_memory" ||
+        TLC=="sanitize_thread"
+    )
+)
+||
+(
+    label=="windows" && (
+        TLC=="cygwin" ||
+        TLC=="default" ||
+        TLC=="mingw" ||
+        TLC=="nmake-vs2013-x64" ||
+        TLC=="vs-12-2013" ||
+        TLC=="vs-12-2013-win64"
+    )
+)
+```
