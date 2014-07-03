@@ -23,8 +23,9 @@ Verify created `id`:
 id jenkins-bot
 ```
 
-Fix user's directory permission:
+Create user directory:
 ```bash
+sudo mkdir /Users/jenkins-bot
 sudo chown -R jenkins-bot:508 /Users/jenkins-bot
 ```
 
