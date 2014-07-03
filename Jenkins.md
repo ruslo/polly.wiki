@@ -67,8 +67,8 @@ build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_U
         TLC=="default" ||
         TLC=="mingw" ||
         TLC=="nmake-vs2013-x64" ||
-        TLC=="vs-12-2013" ||
-        TLC=="vs-12-2013-win64"
+        TLC=="vs2013x64" ||
+        TLC=="vs2013"
     )
 )
 ```
