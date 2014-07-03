@@ -5,6 +5,14 @@
 * [mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
 * [linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
 
+### SSH
+#### Mac
+* restart:
+```
+sudo launchctl stop com.openssh.sshd
+sudo launchctl start com.openssh.sshd
+```
+
 ### Python build
 ```python
 import imp
