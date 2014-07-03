@@ -61,5 +61,5 @@ imp.load_source('jenkins', script).run()
 
 ### CMake install
 ```bash
-build.py --install --toolchain default --config Release --fwd "CMAKE_USE_SYSTEM_CURL=YES"
+build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_USE_SYSTEM_CURL=YES"
 ```
