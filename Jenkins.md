@@ -15,7 +15,7 @@ sudo dscl . -create /Users/jenkins-bot NFSHomeDirectory /Users/jenkins-bot
 
 Create password:
 ```bash
-passwd jenkins-bot
+sudo passwd jenkins-bot
 ```
 
 Verify created `id`:
