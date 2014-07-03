@@ -11,7 +11,11 @@ sudo dscl . -create /Users/jenkins-bot RealName "Jenkins Bot"
 sudo dscl . -create /Users/jenkins-bot UniqueID "1010"
 sudo dscl . -create /Users/jenkins-bot PrimaryGroupID 508
 sudo dscl . -create /Users/jenkins-bot NFSHomeDirectory /Users/jenkins-bot
-sudo dscl . -passwd /Users/jenknis-bot password
+```
+
+Create password:
+```bash
+passwd jenkins-bot
 ```
 
 Verify created `id`:
