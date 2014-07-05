@@ -7,6 +7,21 @@
 * [Matrix Project](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Project+Plugin)
 * [Matrix Reloaded](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Reloaded+Plugin)
 
+### Project
+* Open URL `http://yourjenkins/server` and choose `New Item`:
+
+![new item](https://cdn.mediacru.sh/CM6mDesZKieE.png)
+
+* Then `Build multi-configuration project`:
+
+![multi configuration project](https://cdn.mediacru.sh/rqTtUtDzDxFQ.png)
+
+* Enter the path to your repo in `Source Code Management` section and other parameters you need.
+* Since project use CMake to build it's necessary to remove temporary directories before start.
+So add `Clean before checkout` in `Additional Behaviours`:
+
+![clean before checkout](https://cdn.mediacru.sh/28sFCO4ZKJFE.png)
+
 ### Python build
 ```python
 import imp
