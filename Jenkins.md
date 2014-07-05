@@ -1,6 +1,11 @@
 # Installation on Jenkins CI
-* http://jenkins-ci.org/
+* [Jenkins](http://jenkins-ci.org/)
 
+### Plugins
+* [Git](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin)
+* [GitHub](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Plugin)
+* [Matrix Project](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Project+Plugin)
+* [Matrix Reloaded](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Reloaded+Plugin)
 
 ### Python build
 ```python
