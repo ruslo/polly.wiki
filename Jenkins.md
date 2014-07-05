@@ -1,17 +1,6 @@
 # Installation on Jenkins CI
 * http://jenkins-ci.org/
 
-### Creating user
-* [mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
-* [linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
-
-### SSH
-#### Mac
-* restart:
-```
-sudo launchctl stop com.openssh.sshd
-sudo launchctl start com.openssh.sshd
-```
 
 ### Python build
 ```python
@@ -71,4 +60,13 @@ build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_U
         TLC=="vs2013"
     )
 )
+```
+
+### Other
+* [creating user on mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
+* [creating user on linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
+* restart ssh on mac:
+```
+sudo launchctl stop com.openssh.sshd
+sudo launchctl start com.openssh.sshd
 ```
