@@ -92,7 +92,7 @@ Additionally:
  * Xcode only
  * It's not `iphoneos` or `iphonesimulator` toolchain, this toolchain designed to be used with
 [patched](https://github.com/ruslo/CMake/releases) CMake version.
-
+ * [Keychain unlock note](http://stackoverflow.com/a/581002/2288008)
 ### ios-i386-armv7
 * Name: `iOS Universal (iphoneos + iphonesimulator) / i386 / armv7 / c++11 support`
 * Same as `ios`, but limited to `i386` and `armv7` architectures
