@@ -23,6 +23,52 @@ So add `Clean before checkout` in `Additional Behaviours`:
 ![clean before checkout](https://cdn.mediacru.sh/28sFCO4ZKJFE.png)
 
 ### Python build
+
+#### Custom testing
+
+Custom script `jenkins.py` with method `run` in top directory:
+
+```python
+import imp
+import os
+import sys
+
+print('[jenkins] Python executable: {}'.format(sys.executable))
+print('[jenkins] Python version: {}.{}'.format(sys.version_info.major, sys.version_info.minor))
+
+path = os.getenv('PATH')
+print('[jenkins] Path: {}'.format(path))
+
+script = os.path.join(os.getcwd(), 'jenkins.py')
+if not os.path.exists(script):
+  sys.exit('[jenkins] Script `{}` not found'.format(script))
+
+imp.load_source('jenkins', script).run()
+```
+
+Polly script for building and testing cmake project. Read environment variables: `TLC` (TooLChain) and `CFG` (ConFiG):
+```python
+import imp
+import os
+import sys
+
+print('[jenkins] Python executable: {}'.format(sys.executable))
+print('[jenkins] Python version: {}.{}'.format(sys.version_info.major, sys.version_info.minor))
+
+path = os.getenv('PATH')
+print('[jenkins] Path: {}'.format(path))
+
+polly_root = os.getenv('POLLY_ROOT')
+print('[jenkins] POLLY_ROOT: {}'.format(polly_root))
+
+script = os.path.join(polly_root, 'bin', 'jenkins.py')
+if not os.path.exists(script):
+  sys.exit('[jenkins] Script {} not found'.format(script))
+
+imp.load_source('jenkins', script).run()
+```
+
+Same, but with download and unpack:
 ```python
 import imp
 import os
