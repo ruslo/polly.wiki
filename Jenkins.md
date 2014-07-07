@@ -129,6 +129,7 @@ build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_U
 ```
 
 ### Other
+* [windows path too long for git](http://stackoverflow.com/a/22831095/2288008)
 * [creating user on mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
 * [creating user on linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
 * restart ssh on mac:
