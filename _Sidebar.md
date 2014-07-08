@@ -1,5 +1,6 @@
 * [toolchains](https://github.com/ruslo/polly/wiki/Toolchain-list)
 * [jenkins](https://github.com/ruslo/polly/wiki/Jenkins)
+ * [python jenkins build step](https://github.com/ruslo/polly/wiki/Python-scripts)
  * [create user on mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
  * [create user on linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
 * [travis table](https://github.com/ruslo/polly/wiki/Travis-support-table)
