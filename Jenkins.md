@@ -117,6 +117,12 @@ tool like `python` needed:
 
 * [Python scripts examples](https://github.com/ruslo/polly/wiki/Python-scripts)
 
+### Result
+
+* If you do everything carefully after the build done you must see something similar to:
+
+![matrix result](https://cdn.mediacru.sh/HfGNYCv1vkgI.png)
+
 ### Other
 
 * cmake install: `build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_USE_SYSTEM_CURL=YES"`
