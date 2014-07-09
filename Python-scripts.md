@@ -38,7 +38,7 @@ if not os.path.exists(script):
 imp.load_source('jenkins', script).run()
 ```
 
-* Same, but with download and unpack:
+* Same, but with download and unpack (prototype, untested):
 ```python
 import imp
 import os
