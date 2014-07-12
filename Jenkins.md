@@ -123,6 +123,11 @@ tool like `python` needed:
 
 ![matrix result](https://cdn.mediacru.sh/HfGNYCv1vkgI.png)
 
+### Next
+
+* [Jenkins pitfalls](https://github.com/ruslo/hunter/wiki/Jenkins-%28pitfalls%29)
+* [Jenkins (hunter)](https://github.com/ruslo/hunter/wiki/Jenkins)
+
 ### Other
 
 * cmake install: `build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_USE_SYSTEM_CURL=YES"`
