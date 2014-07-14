@@ -6,7 +6,6 @@
 * [GitHub](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Plugin)
 * [Matrix Project](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Project+Plugin)
 * [Matrix Reloaded](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Reloaded+Plugin)
-* [Python Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Python+Plugin)
 * [Conditional BuildStep](https://wiki.jenkins-ci.org/display/JENKINS/Conditional+BuildStep+Plugin)
 
 ### Project
