@@ -107,7 +107,7 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
 )
 ||
 (
-    label=="windows" && (
+    label=="cygwin" && (
         TOOLCHAIN=="cygwin" ||
         TOOLCHAIN=="default"
     )
