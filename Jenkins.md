@@ -146,7 +146,7 @@ C:\path\to\cygwin\bin\python3.2m.exe "%POLLY_ROOT%/bin/jenkins.py"
 
 * If you do everything carefully after the build done you must see something similar to:
 
-![matrix result](https://cdn.mediacru.sh/HfGNYCv1vkgI.png)
+![matrix result](https://cdn.mediacru.sh/Xxog6upKqCgV.png)
 
 ### Next
 
