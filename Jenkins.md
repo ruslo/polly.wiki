@@ -51,13 +51,14 @@ gcc
 ios
 libcxx
 mingw
-nmake-vs2013-x64
+nmake-vs-12-2013
+nmake-vs-12-2013-win64
 sanitize_address
 sanitize_leak
 sanitize_memory
 sanitize_thread
-vs2013
-vs2013x64
+vs-12-2013
+vs-12-2013-win64
 xcode
 ```
 
@@ -99,9 +100,10 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
         TOOLCHAIN=="cygwin" ||
         TOOLCHAIN=="default" ||
         TOOLCHAIN=="mingw" ||
-        TOOLCHAIN=="nmake-vs2013-x64" ||
-        TOOLCHAIN=="vs2013" ||
-        TOOLCHAIN=="vs2013x64"
+        TOOLCHAIN=="nmake-vs-12-2013" ||
+        TOOLCHAIN=="nmake-vs-12-2013-win64" ||
+        TOOLCHAIN=="vs-12-2013" ||
+        TOOLCHAIN=="vs-12-2013-win64"
     )
 )
 ```
