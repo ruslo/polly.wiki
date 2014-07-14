@@ -22,7 +22,8 @@
  * [vs-12-2013](https://github.com/ruslo/polly/wiki/Toolchain-list#vs-12-2013)
  * [cygwin](https://github.com/ruslo/polly/wiki/Toolchain-list#cygwin)
  * [mingw](https://github.com/ruslo/polly/wiki/Toolchain-list#mingw)
- * [nmake-vs2013-x64](https://github.com/ruslo/polly/wiki/Toolchain-list#nmake-vs2013-x64)
+ * [nmake-vs-12-2013-win64](https://github.com/ruslo/polly/wiki/Toolchain-list#nmake-vs-12-2013-win64)
+ * [nmake-vs-12-2013](https://github.com/ruslo/polly/wiki/Toolchain-list#nmake-vs-12-2013)
 
 ## Toolchains
 ### utilities/polly_common.cmake
@@ -166,6 +167,10 @@ Additionally:
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`
 * *Note*: `mingw32-make.exe` must be in `PATH` (or `MINGW_PATH` for `build.py` script)
 
-### nmake-vs2013-x64
+### nmake-vs-12-2013-win64
 
 * Name `NMake / Visual Studio 2013 / x64`
+
+### nmake-vs-12-2013
+
+* Name `NMake / Visual Studio 2013 / x86`
