@@ -97,7 +97,6 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
 ||
 (
     label=="windows" && (
-        TOOLCHAIN=="cygwin" ||
         TOOLCHAIN=="default" ||
         TOOLCHAIN=="mingw" ||
         TOOLCHAIN=="nmake-vs-12-2013" ||
@@ -106,18 +105,42 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
         TOOLCHAIN=="vs-12-2013-win64"
     )
 )
+||
+(
+    label=="windows" && (
+        TOOLCHAIN=="cygwin" ||
+        TOOLCHAIN=="default"
+    )
+)
 ```
 
 ![combination filter](https://cdn.mediacru.sh/Qe-OTv3UFaIJ.png)
 
-### Python build
+### Conditional Build Step
 
-* Neither `Execute shell` nor `Execute Windows batch command` fit for cross-plaftorm build some other
-tool like `python` needed:
+Every platform has it's own build step.
 
-![execute python script](https://cdn.mediacru.sh/n6MkJ3mpgwQr.png)
+* Linux (`Execute shell`)
+```bash
+/usr/bin/python3 "${POLLY_ROOT}/bin/jenkins.py"
+```
 
-* [Python scripts examples](https://github.com/ruslo/polly/wiki/Python-scripts)
+* Mac (`Execute shell`)
+```bash
+/usr/local/bin/python3 "${POLLY_ROOT}/bin/jenkins.py"
+```
+
+* Windows (`Execute windows batch command`)
+```cmd
+C:\path\to\python.exe "%POLLY_ROOT%\bin\jenkins.py"
+```
+
+* Cygwin (`Execute windows batch command`)
+```cmd
+C:\path\to\cygwin\bin\python3.2m.exe "%POLLY_ROOT%/bin/jenkins.py"
+```
+
+*Note*: Used `Conditional BuildStep` plugin
 
 ### Result
 
