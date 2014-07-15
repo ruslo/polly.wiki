@@ -1,5 +1,8 @@
 * [toolchains](https://github.com/ruslo/polly/wiki/Toolchain-list)
 * [jenkins](https://github.com/ruslo/polly/wiki/Jenkins)
+ * [jenkins build bot](https://github.com/ruslo/polly/wiki/Jenkins-%28build-bot%29)
+ * [jenkins hunter](https://github.com/ruslo/hunter/wiki/Jenkins)
+ * [jenkins pitfalls](https://github.com/ruslo/hunter/wiki/Jenkins-%28pitfalls%29)
  * [create user on mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
  * [create user on linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
 * [travis table](https://github.com/ruslo/polly/wiki/Travis-support-table)
