@@ -36,4 +36,4 @@
 
 #### Debug
 
-If something went wrong or unexpected check the jenkins log: `Jenkins` -> `Manage Jenkins` -> `System Log`
+If something went wrong or some unexpected behaviour happens check the jenkins log: `Jenkins` -> `Manage Jenkins` -> `System Log`
