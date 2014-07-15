@@ -150,8 +150,10 @@ C:\path\to\cygwin\bin\python3.2m.exe "%POLLY_ROOT%/bin/jenkins.py"
 
 ### Next
 
-* [Jenkins pitfalls](https://github.com/ruslo/hunter/wiki/Jenkins-%28pitfalls%29)
-* [Jenkins (hunter)](https://github.com/ruslo/hunter/wiki/Jenkins)
+* [build bot, PR](https://github.com/ruslo/polly/wiki/Jenkins-%28build-bot,-PR%29)
+* [build bot, integration](https://github.com/ruslo/polly/wiki/Jenkins-%28build-bot,-integration%29)
+* [pitfalls](https://github.com/ruslo/hunter/wiki/Jenkins-%28pitfalls%29)
+* [hunter](https://github.com/ruslo/hunter/wiki/Jenkins)
 
 ### Other
 
