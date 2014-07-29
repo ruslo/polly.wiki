@@ -120,6 +120,16 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
 
 ![combination filter](https://cdn.mediacru.sh/Qe-OTv3UFaIJ.png)
 
+### Build Environment
+
+To view the git branch name and first 6 letters of SHA1 add `Build Name`:
+
+```
+#${BUILD_NUMBER} (${GIT_BRANCH} - ${GIT_REVISION, length=6})
+```
+
+![set build name](https://cdn.mediacru.sh/WJcrjM7cCUbf.png)
+
 ### Conditional Build Step
 
 Every platform has it's own build step.
