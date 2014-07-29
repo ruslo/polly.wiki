@@ -2,11 +2,11 @@
 * [Jenkins](http://jenkins-ci.org/)
 
 ### Plugins
-* [Git](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin)
+* [Git Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin)
 * [GitHub](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Plugin)
-* [Matrix Project](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Project+Plugin)
+* [Matrix Project Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Project+Plugin)
 * [Matrix Reloaded](https://wiki.jenkins-ci.org/display/JENKINS/Matrix+Reloaded+Plugin)
-* [Conditional BuildStep](https://wiki.jenkins-ci.org/display/JENKINS/Conditional+BuildStep+Plugin)
+* [Conditional BuildStep Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Conditional+BuildStep+Plugin)
 
 ### Project
 * Open URL `http://yourjenkins/server` and choose `New Item`:
