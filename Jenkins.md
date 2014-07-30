@@ -27,8 +27,8 @@ So add `Clean before checkout` in `Additional Behaviours`:
 
 ![clean before checkout](https://cdn.mediacru.sh/28sFCO4ZKJFE.png)
 
-* Choose when to start a build in `Build Triggers` section. For example to poll every minute (note
-that it's better to use hooks):
+* Choose when to start a build in `Build Triggers` section. For example to poll every minute (or
+something less often like once a day `H H * * *` if you're using hooks):
 
 ![build triggers](https://cdn.mediacru.sh/JeaZ9m7A19AY.png)
 
