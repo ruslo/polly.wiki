@@ -175,6 +175,7 @@ C:\path\to\cygwin\bin\python3.2m.exe "%POLLY_ROOT%/bin/jenkins.py"
 * [creating user on mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
 * [creating user on linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
 * [install java on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
+* [alternative windows slave install](https://wiki.jenkins-ci.org/display/JENKINS/Launch+Java+Web+Start+slave+agent+via+Windows+Scheduler)
 * restart ssh on mac:
 ```
 sudo launchctl stop com.openssh.sshd
