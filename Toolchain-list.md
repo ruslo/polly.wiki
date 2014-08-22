@@ -2,6 +2,7 @@
 
 * [default](https://github.com/ruslo/polly/wiki/Toolchain-list#default)
 * [libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#libcxx)
+* [clang-lto](https://github.com/ruslo/polly/wiki/Toolchain-list#clang-lto)
 * [clang_libstdcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#clang_libstdcxx)
 * [custom_libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#custom_libcxx)
 * [xcode](https://github.com/ruslo/polly/wiki/Toolchain-list#xcode)
@@ -41,6 +42,11 @@ Additionally:
 * Name: `clang / LLVM Standard C++ Library (libc++) / c++11 support`
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-stdlib=libc++`
+
+### libcxx
+* Name: `clang / LLVM Standard C++ Library (libc++) / c++11 support / LTO`
+* Set `CMAKE_C{XX}_COMPILER` to `clang`
+* Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-stdlib=libc++`, `-flto`
 
 ### clang_libstdcxx
 * Name: `clang / GNU Standard C++ Library (libstdc++) / c++11 support`
