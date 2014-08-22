@@ -48,6 +48,7 @@ and slaves' labels to build. E.g. if every slave marked with `linux`, `mac` or `
 * List of toolchains (alphabetically):
 ```
 analyze
+clang-lto
 clang_libstdcxx
 cygwin
 default
@@ -76,6 +77,7 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
 (
     label=="mac" && (
         TOOLCHAIN=="analyze" ||
+        TOOLCHAIN=="clang-lto" ||
         TOOLCHAIN=="clang_libstdcxx" ||
         TOOLCHAIN=="default" ||
         TOOLCHAIN=="gcc" ||
