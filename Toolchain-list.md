@@ -43,7 +43,7 @@ Additionally:
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-stdlib=libc++`
 
-### libcxx
+### clang-lto
 * Name: `clang / LLVM Standard C++ Library (libc++) / c++11 support / LTO`
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-stdlib=libc++`, `-flto`
