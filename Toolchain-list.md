@@ -79,7 +79,7 @@ Additionally:
 * Same as `gcc`, but with `gcc 4.8`. (See [usage](https://github.com/travis-ci-tester/travis-test-gcc-cxx-11))
 
 ### ios
-* Name: `iOS Universal (iphoneos + iphonesimulator) / c++11 support`
+* Name: `iOS x.y Universal (iphoneos + iphonesimulator) / c++11 support`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`
 * Defaults to fix [try_compile](http://www.cmake.org/cmake/help/v2.8.12/cmake.html#command:try_compile) command:
  * Set `MACOSX_BUNDLE_GUI_IDENTIFIER` to `com.example`
@@ -89,17 +89,20 @@ Additionally:
 * Set `IPHONEOS_ARCHS` to `armv7;armv7s;arm64`
 * Set `IPHONESIMULATOR_ARCHS` to `i386;x86_64`
 * Set `XCODE_DEVELOPER_ROOT` to `xcode-select -print-path` (e.g. `/Applications/Xcode.app/Contents/Developer/`)
-* Try to detect highest ios version and save it to `IOS_SDK_VERSION` (e.g. `6.1`)
 * Set `IPHONESIMULATOR_ROOT`/`IPHONEOS_ROOT` (e.g.
 `/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer`)
 * Set `IPHONESIMULATOR_SDK_ROOT`/`IPHONEOS_SDK_ROOT` using `IPHONE*_ROOT` and `IOS_SDK_VERSION`
 (e.g. `/.../Xcode.app/.../iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator6.1.sdk/`)
-* Set `HUNTER_CMAKE_GENERATOR` to `Xcode` for [hunter](https://github.com/ruslo/hunter) support
 * *Note*
- * Xcode only
+ * Xcode only (since Xcode 5.0.0)
  * It's not `iphoneos` or `iphonesimulator` toolchain, this toolchain designed to be used with
 [patched](https://github.com/ruslo/CMake/releases) CMake version.
  * [Keychain unlock note](http://stackoverflow.com/a/581002/2288008)
+ * `build.py` script can detect environment variables `IOS_X_Y_DEVELOPER_DIR` to set `DEVELOPER_DIR` to appropriate value, e.g. switching between `7.0` and `7.1`:
+```
+export IOS_7_1_DEVELOPER_DIR=/Applications/xcode/5.1.1/Xcode.app/Contents/Developer
+export IOS_7_0_DEVELOPER_DIR=/Applications/xcode/5.0.2/Xcode.app/Contents/Developer
+```
 
 ### ios-i386-armv7
 * Name: `iOS Universal (iphoneos + iphonesimulator) / i386 / armv7 / c++11 support`
