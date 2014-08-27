@@ -3,8 +3,8 @@
 * [default](https://github.com/ruslo/polly/wiki/Toolchain-list#default)
 * [libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#libcxx)
 * [clang-lto](https://github.com/ruslo/polly/wiki/Toolchain-list#clang-lto)
-* [clang_libstdcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#clang_libstdcxx)
-* [custom_libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#custom_libcxx)
+* [clang-libstdcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#clang-libstdcxx)
+* [custom-libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#custom-libcxx)
 * [xcode](https://github.com/ruslo/polly/wiki/Toolchain-list#xcode)
 * [gcc](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc)
 * [gcc48](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc48)
@@ -14,10 +14,10 @@
  * [ios-nocodesign](https://github.com/ruslo/polly/wiki/Toolchain-list#ios-nocodesign)
 * Clang tools
  * [analyze](https://github.com/ruslo/polly/wiki/Toolchain-list#analyze)
- * [sanitize_address](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize_address)
- * [sanitize_leak](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize_leak)
- * [sanitize_memory](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize_memory)
- * [sanitize_thread](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize_thread)
+ * [sanitize-address](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize-address)
+ * [sanitize-leak](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize-leak)
+ * [sanitize-memory](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize-memory)
+ * [sanitize-thread](https://github.com/ruslo/polly/wiki/Toolchain-list#sanitize-thread)
 * Windows
  * [vs-12-2013-win64](https://github.com/ruslo/polly/wiki/Toolchain-list#vs-12-2013-win64)
  * [vs-12-2013](https://github.com/ruslo/polly/wiki/Toolchain-list#vs-12-2013)
@@ -48,12 +48,12 @@ Additionally:
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-stdlib=libc++`, `-flto`
 
-### clang_libstdcxx
+### clang-libstdcxx
 * Name: `clang / GNU Standard C++ Library (libstdc++) / c++11 support`
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-stdlib=libstdc++`
 
-### custom_libcxx
+### custom-libcxx
 * Name: `clang / Custom LLVM Standard C++ Library (libc++) / c++11 support`
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-stdlib=libc++`, `-nostdinc++`
@@ -75,7 +75,7 @@ Additionally:
 * Set `CMAKE_C{XX}_COMPILER` to `gcc`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`
 
-### gcc48
+### gcc-4-8
 * Same as `gcc`, but with `gcc 4.8`. (See [usage](https://github.com/travis-ci-tester/travis-test-gcc-cxx-11))
 
 ### ios
@@ -123,7 +123,7 @@ export IOS_7_0_DEVELOPER_DIR=/Applications/xcode/5.0.2/Xcode.app/Contents/Develo
  * analyze file (and fail on some warnings) 
  * compile file and produce usable binaries
 
-### sanitize_address
+### sanitize-address
 * Name `Clang address sanitizer / c++11 support`
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-fsanitize=address`, `-g`
@@ -132,14 +132,14 @@ export IOS_7_0_DEVELOPER_DIR=/Applications/xcode/5.0.2/Xcode.app/Contents/Develo
 * http://clang.llvm.org/docs/AddressSanitizer.html
 * Linux, Mac
 
-### sanitize_leak
+### sanitize-leak
 * Name `Clang memory leaks sanitizer / c++11 support`
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-fsanitize=leak`, `-g`
 * http://clang.llvm.org/docs/LeakSanitizer.html
 * Linux
 
-### sanitize_memory
+### sanitize-memory
 * Name `Clang memory sanitizer / c++11 support`
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-fsanitize=memory`, `-fsanitize-memory-track-origins`, `-g`
@@ -147,7 +147,7 @@ export IOS_7_0_DEVELOPER_DIR=/Applications/xcode/5.0.2/Xcode.app/Contents/Develo
 * Detect uninitialized reads
 * Linux
 
-### sanitize_thread
+### sanitize-thread
 * Name `Clang thread sanitizer / c++11 support`
 * Set `CMAKE_C{XX}_COMPILER` to `clang`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-fsanitize=thread`, `-fPIE`, `-pie`, `-g`
