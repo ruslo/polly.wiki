@@ -49,7 +49,7 @@ and slaves' labels to build. E.g. if every slave marked with `linux`, `mac` or `
 ```
 analyze
 clang-lto
-clang_libstdcxx
+clang-libstdcxx
 cygwin
 default
 gcc
@@ -60,10 +60,10 @@ libcxx
 mingw
 nmake-vs-12-2013
 nmake-vs-12-2013-win64
-sanitize_address
-sanitize_leak
-sanitize_memory
-sanitize_thread
+sanitize-address
+sanitize-leak
+sanitize-memory
+sanitize-thread
 vs-12-2013
 vs-12-2013-win64
 xcode
@@ -80,14 +80,14 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
     label=="mac" && (
         TOOLCHAIN=="analyze" ||
         TOOLCHAIN=="clang-lto" ||
-        TOOLCHAIN=="clang_libstdcxx" ||
+        TOOLCHAIN=="clang-libstdcxx" ||
         TOOLCHAIN=="default" ||
         TOOLCHAIN=="gcc" ||
         TOOLCHAIN=="ios-7-0" ||
         TOOLCHAIN=="ios-7-1" ||
         TOOLCHAIN=="ios-8-0" ||
         TOOLCHAIN=="libcxx" ||
-        TOOLCHAIN=="sanitize_address" ||
+        TOOLCHAIN=="sanitize-address" ||
         TOOLCHAIN=="xcode"
     )
 )
@@ -95,13 +95,13 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
 (
     label=="linux" && (
         TOOLCHAIN=="analyze" ||
-        TOOLCHAIN=="clang_libstdcxx" ||
+        TOOLCHAIN=="clang-libstdcxx" ||
         TOOLCHAIN=="default" ||
         TOOLCHAIN=="gcc" ||
-        TOOLCHAIN=="sanitize_address" ||
-        TOOLCHAIN=="sanitize_leak" ||
-        TOOLCHAIN=="sanitize_memory" ||
-        TOOLCHAIN=="sanitize_thread"
+        TOOLCHAIN=="sanitize-address" ||
+        TOOLCHAIN=="sanitize-leak" ||
+        TOOLCHAIN=="sanitize-memory" ||
+        TOOLCHAIN=="sanitize-thread"
     )
 )
 ||
