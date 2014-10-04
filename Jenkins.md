@@ -53,7 +53,9 @@ clang_libstdcxx
 cygwin
 default
 gcc
-ios
+ios-7-0
+ios-7-1
+ios-8-0
 libcxx
 mingw
 nmake-vs-12-2013
@@ -81,7 +83,9 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
         TOOLCHAIN=="clang_libstdcxx" ||
         TOOLCHAIN=="default" ||
         TOOLCHAIN=="gcc" ||
-        TOOLCHAIN=="ios" ||
+        TOOLCHAIN=="ios-7-0" ||
+        TOOLCHAIN=="ios-7-1" ||
+        TOOLCHAIN=="ios-8-0" ||
         TOOLCHAIN=="libcxx" ||
         TOOLCHAIN=="sanitize_address" ||
         TOOLCHAIN=="xcode"
