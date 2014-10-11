@@ -48,8 +48,8 @@ and slaves' labels to build. E.g. if every slave marked with `linux`, `mac` or `
 * List of toolchains (alphabetically):
 ```
 analyze
-clang-lto
 clang-libstdcxx
+clang-lto
 cygwin
 default
 gcc
