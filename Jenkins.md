@@ -138,29 +138,15 @@ To view the git branch name and first 6 letters of SHA1 add `Build Name`:
 
 ### Conditional Build Step
 
-Every platform has it's own build step.
+Every platform has it's own build step (this step is not `Execute python script` since `python3` need to be used instead of default `python`). Use `Execute shell` for Linux/Mac/Cygwin and `Execute windows batch command` for Windows. Content is the same:
 
-* Linux (`Execute shell`)
 ```bash
-/usr/bin/python3 "${POLLY_ROOT}/bin/jenkins.py"
+jenkins.py
 ```
 
-* Mac (`Execute shell`)
-```bash
-/usr/local/bin/python3 "${POLLY_ROOT}/bin/jenkins.py"
-```
-
-* Windows (`Execute windows batch command`)
-```cmd
-C:\path\to\python.exe "%POLLY_ROOT%\bin\jenkins.py"
-```
-
-* Cygwin (`Execute windows batch command`)
-```cmd
-C:\path\to\cygwin\bin\python3.2m.exe "%POLLY_ROOT%/bin/jenkins.py"
-```
-
-*Note*: Used `Conditional BuildStep` plugin
+*Notes*:
+* Add `/path/to/polly/directory/bin` to the PATH environment variable of the slave (`Jenkins` -> `nodes` -> `<Slave name>` -> `Configure` -> `Node properties` -> `Environment variables`)
+* Used `Conditional BuildStep` plugin
 
 ### Result
 
