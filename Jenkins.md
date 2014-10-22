@@ -22,8 +22,7 @@
 ![multi configuration project](https://cdn.mediacru.sh/rqTtUtDzDxFQ.png)
 
 * Enter the path to your repo in `Source Code Management` section and other parameters you need.
-* Since project use CMake to build it's necessary to remove temporary directories before start.
-So add `Clean before checkout` in `Additional Behaviours`:
+* Add `Clean before checkout` in `Additional Behaviours` to remove temporary directories created by CMake's previous build:
 
 ![clean before checkout](https://cdn.mediacru.sh/28sFCO4ZKJFE.png)
 
@@ -156,20 +155,23 @@ jenkins.py
 
 ### Next
 
-* [build bot, PR](https://github.com/ruslo/polly/wiki/Jenkins-%28build-bot,-PR%29)
-* [build bot, integration](https://github.com/ruslo/polly/wiki/Jenkins-%28build-bot,-integration%29)
-* [pitfalls](https://github.com/ruslo/hunter/wiki/Jenkins-%28pitfalls%29)
-* [hunter](https://github.com/ruslo/hunter/wiki/Jenkins)
+* [Build bot (PR)](https://github.com/ruslo/polly/wiki/Jenkins-%28build-bot,-PR%29)
+* [Build bot (integration)](https://github.com/ruslo/polly/wiki/Jenkins-%28build-bot,-integration%29)
+* [Pitfalls](https://github.com/ruslo/hunter/wiki/Jenkins-%28pitfalls%29)
+* [Jenkins with Hunter package manager](https://github.com/ruslo/hunter/wiki/Jenkins)
 
 ### Other
 
-* cmake install: `build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_USE_SYSTEM_CURL=YES"`
-* [creating user on mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
-* [creating user on linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
-* [install java on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
-* [alternative windows slave install](https://wiki.jenkins-ci.org/display/JENKINS/Launch+Java+Web+Start+slave+agent+via+Windows+Scheduler)
+* CMake install:
+```
+build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_USE_SYSTEM_CURL=YES"
+```
+* [Creating user on mac](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-mac%29)
+* [Creating user on linux](https://github.com/ruslo/polly/wiki/Jenkins-%28creating-user-on-linux-ubuntu%29)
+* [Install java on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
+* [Alternative windows slave install](https://wiki.jenkins-ci.org/display/JENKINS/Launch+Java+Web+Start+slave+agent+via+Windows+Scheduler)
 * [Debug ssh connect on cygwin](https://cygwin.com/ml/cygwin/2012-08/msg00551.html)
-* restart ssh on mac:
+* Restart ssh on mac:
 ```
 sudo launchctl stop com.openssh.sshd
 sudo launchctl start com.openssh.sshd
