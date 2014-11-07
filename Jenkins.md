@@ -171,8 +171,6 @@ build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_U
 * [Install java on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
 * [Alternative windows slave install](https://wiki.jenkins-ci.org/display/JENKINS/Launch+Java+Web+Start+slave+agent+via+Windows+Scheduler)
 * [Debug ssh connect on cygwin](https://cygwin.com/ml/cygwin/2012-08/msg00551.html)
-* Restart ssh on mac:
-```
-sudo launchctl stop com.openssh.sshd
-sudo launchctl start com.openssh.sshd
-```
+* [Start sshd on mac](http://superuser.com/questions/104929/how-do-you-run-a-ssh-server-on-mac-os-x)
+* [Change sshd port on mac](http://serverfault.com/questions/18761/how-to-change-sshd-port-on-mac-os-x)
+* [Configure sshd on mac](http://superuser.com/questions/364304/how-do-i-configure-ssh-on-os-x)
