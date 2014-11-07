@@ -174,3 +174,4 @@ build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_U
 * [Start sshd on mac](http://superuser.com/questions/104929/how-do-you-run-a-ssh-server-on-mac-os-x)
 * [Change sshd port on mac](http://serverfault.com/questions/18761/how-to-change-sshd-port-on-mac-os-x)
 * [Configure sshd on mac](http://superuser.com/questions/364304/how-do-i-configure-ssh-on-os-x)
+* [Java install on mac](http://stackoverflow.com/questions/19533528/installing-java-on-os-x-10-9-mavericks)
