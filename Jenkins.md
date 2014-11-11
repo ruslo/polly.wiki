@@ -57,6 +57,7 @@ ios-7-1
 ios-8-0
 libcxx
 mingw
+msys
 nmake-vs-12-2013
 nmake-vs-12-2013-win64
 sanitize-address
@@ -108,6 +109,7 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
     label=="windows" && (
         TOOLCHAIN=="default" ||
         TOOLCHAIN=="mingw" ||
+        TOOLCHAIN=="msys" ||
         TOOLCHAIN=="nmake-vs-12-2013" ||
         TOOLCHAIN=="nmake-vs-12-2013-win64" ||
         TOOLCHAIN=="vs-12-2013" ||
