@@ -23,6 +23,7 @@
  * [vs-12-2013](https://github.com/ruslo/polly/wiki/Toolchain-list#vs-12-2013)
  * [cygwin](https://github.com/ruslo/polly/wiki/Toolchain-list#cygwin)
  * [mingw](https://github.com/ruslo/polly/wiki/Toolchain-list#mingw)
+ * [msys](https://github.com/ruslo/polly/wiki/Toolchain-list#msys)
  * [nmake-vs-12-2013-win64](https://github.com/ruslo/polly/wiki/Toolchain-list#nmake-vs-12-2013-win64)
  * [nmake-vs-12-2013](https://github.com/ruslo/polly/wiki/Toolchain-list#nmake-vs-12-2013)
 
@@ -175,6 +176,13 @@ export IOS_7_0_DEVELOPER_DIR=/Applications/xcode/5.0.2/Xcode.app/Contents/Develo
 * Set `CMAKE_C{XX}_COMPILER` to `gcc`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`
 * *Note*: `mingw32-make.exe` must be in `PATH` (or `MINGW_PATH` for `build.py` script)
+
+### msys
+
+* Name `MSYS / gcc / c++11 support`
+* Set `CMAKE_C{XX}_COMPILER` to `gcc`
+* Add `CMAKE_CXX_FLAGS`: `-std=c++11`
+* *Note*: `make.exe` must be in `PATH` (or `MSYS_PATH` for `build.py` script)
 
 ### nmake-vs-12-2013-win64
 
