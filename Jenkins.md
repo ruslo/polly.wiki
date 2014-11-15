@@ -55,6 +55,7 @@ gcc
 ios-7-0
 ios-7-1
 ios-8-0
+ios-8-1
 libcxx
 mingw
 msys
@@ -86,6 +87,7 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
         TOOLCHAIN=="ios-7-0" ||
         TOOLCHAIN=="ios-7-1" ||
         TOOLCHAIN=="ios-8-0" ||
+        TOOLCHAIN=="ios-8-1" ||
         TOOLCHAIN=="libcxx" ||
         TOOLCHAIN=="sanitize-address" ||
         TOOLCHAIN=="xcode"
