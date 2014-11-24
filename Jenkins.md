@@ -66,6 +66,7 @@ sanitize-leak
 sanitize-memory
 sanitize-thread
 vs-12-2013
+vs-12-2013-xp
 vs-12-2013-win64
 xcode
 ```
@@ -115,6 +116,7 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
         TOOLCHAIN=="nmake-vs-12-2013" ||
         TOOLCHAIN=="nmake-vs-12-2013-win64" ||
         TOOLCHAIN=="vs-12-2013" ||
+        TOOLCHAIN=="vs-12-2013-xp" ||
         TOOLCHAIN=="vs-12-2013-win64"
     )
 )
