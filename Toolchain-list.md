@@ -105,6 +105,15 @@ Additionally:
 export IOS_7_1_DEVELOPER_DIR=/Applications/xcode/5.1.1/Xcode.app/Contents/Developer
 export IOS_7_0_DEVELOPER_DIR=/Applications/xcode/5.0.2/Xcode.app/Contents/Developer
 ```
+Xcode SDK installed by default:
+
+| Xcode | OS X | OS X  | iOS |
+| ----- | ---- | ----- | --- |
+| 5.0.2 | 10.8 | 10.9  | 7.0 |
+| 5.1.1 | 10.8 | 10.9  | 7.1 |
+| 6.0.1 | 10.9 |       | 8.0 |
+| 6.1.1 | 10.9 | 10.10 | 8.1 |
+| 6.2   | 10.9 | 10.10 | 8.2 |
 
 ### ios-i386-armv7
 * Name: `iOS Universal (iphoneos + iphonesimulator) / i386 / armv7 / c++11 support`
