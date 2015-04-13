@@ -6,6 +6,7 @@
 * [clang-libstdcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#clang-libstdcxx)
 * [custom-libcxx](https://github.com/ruslo/polly/wiki/Toolchain-list#custom-libcxx)
 * [xcode](https://github.com/ruslo/polly/wiki/Toolchain-list#xcode)
+* [osx-*](https://github.com/ruslo/polly/wiki/Toolchain-list#osx-A-B)
 * [gcc](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc)
 * [gcc-4-8](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc-4-8)
 * iOS
@@ -71,6 +72,15 @@ Additionally:
 * Note
  * Xcode only
  * Xcode ignores `CMAKE_C{XX}_COMPILER` variable (This is the reason why toolchain exists)
+
+### osx-A-B
+* Name: `Xcode (OS X A.B) / LLVM Standard C++ Library (libc++) / c++11 support`
+* Set `CMAKE_C{XX}_COMPILER` to `xcrun --find clang`
+* Add `CMAKE_CXX_FLAGS`: `-std=c++11`, `-stdlib=libc++`
+* Set `CMAKE_OSX_DEPLOYMENT_TARGET` to `A.B`
+* Set `CMAKE_OSX_SYSROOT` to `.../Platforms/MacOSX.platform/Developer/SDKs/MacOSXA.B.sdk`
+* Environment variables `OSX_A_B_DEVELOPER_DIR` can be used to switch between Xcode versions (see [ios](https://github.com/ruslo/polly/wiki/Toolchain-list#ios) toolchain)
+* See `xcode` toolchain notes
 
 ### gcc
 * Name: `gcc / c++11 support`
