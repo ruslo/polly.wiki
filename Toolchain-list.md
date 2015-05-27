@@ -9,6 +9,8 @@
 * [osx-*](https://github.com/ruslo/polly/wiki/Toolchain-list#osx-a-b)
 * [gcc](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc)
 * [gcc-4-8](https://github.com/ruslo/polly/wiki/Toolchain-list#gcc-4-8)
+* Android
+ * [android-ndk-*](https://github.com/ruslo/polly/wiki/Toolchain-list#android-ndk-xxx)
 * iOS
  * [ios](https://github.com/ruslo/polly/wiki/Toolchain-list#ios)
  * [ios-i386-armv7](https://github.com/ruslo/polly/wiki/Toolchain-list#ios-i386-armv7)
@@ -89,6 +91,25 @@ Additionally:
 
 ### gcc-4-8
 * Same as `gcc`, but with `gcc 4.8`. (See [usage](https://github.com/travis-ci-tester/travis-test-gcc-cxx-11))
+
+### android-ndk-xxx
+* Name: `Android NDK xxx / c++11 support`
+* Add `CMAKE_CXX_FLAGS`: `-std=c++11`
+* Include [android-toolchain](https://github.com/taka-no-me/android-cmake)
+* Check environment variable `ANDROID_NDK_xxx`. If this variable is defined add `-DANDROID_NDK=...` option. Example:
+```
+> export ANDROID_NDK_r10e=~/android/android-ndk-r10e
+> build.py --toolchain android-ndk-r10e --verbose
+Execute command: [
+  `cmake`
+  `-H.`
+  `-B/.../_builds/android-ndk-r10e`
+  `-GUnix Makefiles`
+  ...
+  `-DANDROID_NDK=~/android/android-ndk-r10e`
+  ...
+]
+```
 
 ### ios
 * Name: `iOS x.y Universal (iphoneos + iphonesimulator) / c++11 support`
