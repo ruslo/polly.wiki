@@ -110,6 +110,7 @@ Execute command: [
   ...
 ]
 ```
+* [Android history by API level](https://en.wikipedia.org/wiki/Android_version_history#Version_history_by_API_level)
 
 ### ios
 * Name: `iOS x.y Universal (iphoneos + iphonesimulator) / c++11 support`
