@@ -147,6 +147,7 @@ Xcode SDK installed by default:
 | 6.0.1 | 10.9 |       | 8.0 |
 | 6.1.1 | 10.9 | 10.10 | 8.1 |
 | 6.2   | 10.9 | 10.10 | 8.2 |
+| 6.4   | 10.9 | 10.10 | 8.4 |
 
 ### ios-i386-armv7
 * Name: `iOS Universal (iphoneos + iphonesimulator) / i386 / armv7 / c++11 support`
