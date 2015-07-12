@@ -160,6 +160,13 @@ Xcode SDK installed by default:
 `$POLLY_ROOT/scripts/NoCodeSign.xcconfig` file (do not forget `export`!)
 * Very helpful in server testing (no need to install developer sertificate)
 
+### raspberrypi2-cxx11
+* Name: `RaspberryPi 2 Cross Compile / C++11`
+* You need to define next environment variables:
+ * `RASPBERRYPI_CROSS_COMPILE_TOOLCHAIN_PATH` - absolute path of the "bin" directory for the toolchain
+ * `RASPBERRYPI_CROSS_COMPILE_TOOLCHAIN_PREFIX` - triplet of the toolchain (ex: arm-linux-gnueabihf)
+ * `RASPBERRYPI_CROSS_COMPILE_SYSROOT` - sysroot
+
 ### analyze
 * Name `Clang static analyzer / c++11 support`
 * Set `CMAKE_CXX_COMPILER` to wrapper [script](https://github.com/ruslo/polly/blob/master/scripts/clang-analyze.sh)
