@@ -184,3 +184,4 @@ build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_U
 * [Configure sshd on mac](http://superuser.com/questions/364304/how-do-i-configure-ssh-on-os-x)
 * [SSH: do not forget UsePAM](http://apple.stackexchange.com/questions/34090)
 * [Java install on mac](http://stackoverflow.com/questions/19533528/installing-java-on-os-x-10-9-mavericks)
+* [Start service on mac](http://stackoverflow.com/a/13372744/2288008)
