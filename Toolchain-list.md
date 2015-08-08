@@ -32,6 +32,8 @@
  * [msys](https://github.com/ruslo/polly/wiki/Toolchain-list#msys)
  * [nmake-vs-12-2013-win64](https://github.com/ruslo/polly/wiki/Toolchain-list#nmake-vs-12-2013-win64)
  * [nmake-vs-12-2013](https://github.com/ruslo/polly/wiki/Toolchain-list#nmake-vs-12-2013)
+* Cross compiling
+ * [linux-gcc-x64](https://github.com/ruslo/polly/wiki/Toolchain-list#linux-gcc-x64)
 
 ## Toolchains
 ### utilities/polly_common.cmake
@@ -249,3 +251,9 @@ Xcode SDK installed by default:
 ### nmake-vs-12-2013
 
 * Name `NMake / Visual Studio 2013 / x86`
+
+### linux-gcc-x64
+
+* Name `Linux / gcc / x86_64 / c++11 support`
+* `x86_64-pc-linux-gcc` should be in PATH
+* Tested: http://crossgcc.rts-software.org/doku.php?id=compiling_for_linux
