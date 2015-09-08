@@ -100,20 +100,7 @@ Additionally:
 * Name: `Android NDK xxx / c++11 support`
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`
 * Include [android-toolchain](https://github.com/taka-no-me/android-cmake)
-* Check environment variable `ANDROID_NDK_xxx`. If this variable is defined add `-DANDROID_NDK=...` option. Example:
-```
-> export ANDROID_NDK_r10e=~/android/android-ndk-r10e
-> build.py --toolchain android-ndk-r10e --verbose
-Execute command: [
-  `cmake`
-  `-H.`
-  `-B/.../_builds/android-ndk-r10e`
-  `-GUnix Makefiles`
-  ...
-  `-DANDROID_NDK=~/android/android-ndk-r10e`
-  ...
-]
-```
+* Check environment variable `ANDROID_NDK_xxx`. If this variable is defined set CMake `ANDROID_NDK`
 * [Android history by API level](https://en.wikipedia.org/wiki/Android_version_history#Version_history_by_API_level)
 
 ### ios
