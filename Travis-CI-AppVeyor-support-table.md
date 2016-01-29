@@ -8,11 +8,13 @@
   clang-libstdcxx  | **YES** |
   custom-libcxx    | *no*    | Libcxx installation needed (TODO hunter?)
   xcode            | **YES** |
+  osx-10-9         | **YES** |
   gcc              | **YES** |
   gcc48            | *no*    | This is linux workaround toolchain
   ios              | *no*    | need to install developer sertificate (use `ios-nocodesign`)
   ios-i386-armv7   | *no*    | need to install developer sertificate (use `ios-nocodesign`)
   ios-nocodesign   | **YES** |
+  android-ndk-r10e-api-19-armeabi-v7a-neon | **YES** |
   analyze          | **YES** |
   sanitize-address | *no*    | https://github.com/travis-ci-tester/travis-test-mac-clang-address-sanitizer (Need to build clang from sources)
   sanitize-leak    | *no*    | [linux only](http://clang.llvm.org/docs/LeakSanitizer.html)
@@ -28,11 +30,13 @@
   clang-libstdcxx  | **YES** |
   custom-libcxx    | *no*    | Libcxx installation needed (TODO hunter?)
   xcode            | *no*    | Mac OS X only
+  osx-10-9         | *no*    | Mac OS X only
   gcc              | *no* | https://github.com/travis-ci-tester/travis-test-gcc-cxx-11
   gcc48            | **YES** | workaround for broken `gcc`
   ios              | *no*    | Mac OS X only
   ios-i386-armv7   | *no*    | Mac OS X only
   ios-nocodesign   | *no*    | Mac OS X only
+  android-ndk-r10e-api-19-armeabi-v7a-neon | **YES** |
   analyze          | **YES** |
   sanitize-address | **YES** |
   sanitize-leak    | **YES** |
