@@ -14,7 +14,7 @@
   ios              | *no*    | need to install developer sertificate (use `ios-nocodesign`)
   ios-i386-armv7   | *no*    | need to install developer sertificate (use `ios-nocodesign`)
   ios-nocodesign   | **YES** |
-  android-ndk-r10e-api-19-armeabi-v7a-neon | **YES** |
+  android-...      | **YES** |
   analyze          | **YES** |
   sanitize-address | *no*    | https://github.com/travis-ci-tester/travis-test-mac-clang-address-sanitizer (Need to build clang from sources)
   sanitize-leak    | *no*    | [linux only](http://clang.llvm.org/docs/LeakSanitizer.html)
@@ -36,7 +36,7 @@
   ios              | *no*    | Mac OS X only
   ios-i386-armv7   | *no*    | Mac OS X only
   ios-nocodesign   | *no*    | Mac OS X only
-  android-ndk-r10e-api-19-armeabi-v7a-neon | **YES** |
+  android-...      | **YES** |
   analyze          | **YES** |
   sanitize-address | **YES** |
   sanitize-leak    | **YES** |
