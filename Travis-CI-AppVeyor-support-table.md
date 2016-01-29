@@ -47,16 +47,16 @@
 
   name                 | support | notes
 -----------------------|---------|------
-default                |         |
-ninja-vs-12-2013-win64 |         |
-nmake-vs-12-2013-win64 |         |
-nmake-vs-12-2013       |         |
-vs-10-2010             |         |
-vs-11-2012             |         |
-vs-12-2013-win64       |         |
-vs-12-2013-xp          |         |
-vs-12-2013             |         |
-vs-14-2015             |         |
+default                | **YES** |
+ninja-vs-12-2013-win64 | **YES** |
+nmake-vs-12-2013-win64 | **YES** |
+nmake-vs-12-2013       | **YES** |
+vs-10-2010             | **YES** |
+vs-11-2012             | **YES** |
+vs-12-2013-win64       | **YES** |
+vs-12-2013-xp          | **YES** |
+vs-12-2013             | **YES** |
+vs-14-2015             | **YES** |
 vs-8-2005              | *no*    | [Not installed](http://www.appveyor.com/docs/installed-software)
-vs-9-2008              |         |
-mingw                  |         |
+vs-9-2008              | **YES** |
+mingw                  | **YES** |
