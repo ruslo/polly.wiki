@@ -57,6 +57,6 @@ vs-12-2013-win64       |         |
 vs-12-2013-xp          |         |
 vs-12-2013             |         |
 vs-14-2015             |         |
-vs-8-2005              |         |
+vs-8-2005              | *no*    | [Not installed](http://www.appveyor.com/docs/installed-software)
 vs-9-2008              |         |
 mingw                  |         |
