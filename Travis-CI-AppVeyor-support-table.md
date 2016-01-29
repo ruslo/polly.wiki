@@ -1,6 +1,6 @@
 * https://github.com/travis-ci-tester/toolchain-table
 
-### Mac OS X
+### Mac OS X (Travis CI)
   name             | support | notes
 -------------------|---------|------
   default          | **YES** |
@@ -19,7 +19,7 @@
   sanitize-memory  | *no*    | [linux only](http://clang.llvm.org/docs/MemorySanitizer.html)
   sanitize-thread  | *no*    | [linux only](http://clang.llvm.org/docs/ThreadSanitizer.html)
 
-### Linux
+### Linux (Travis CI)
 
   name             | support | notes
 -------------------|---------|------
@@ -38,3 +38,21 @@
   sanitize-leak    | **YES** |
   sanitize-memory  | *no* | https://github.com/travis-ci-tester/travis-test-linux-clang-memory-sanitizer
   sanitize-thread  | **YES** |
+
+### Windows (AppVeyor)
+
+  name                 | support | notes
+-----------------------|---------|------
+default                |         |
+ninja-vs-12-2013-win64 |         |
+nmake-vs-12-2013-win64 |         |
+nmake-vs-12-2013       |         |
+vs-10-2010             |         |
+vs-11-2012             |         |
+vs-12-2013-win64       |         |
+vs-12-2013-xp          |         |
+vs-12-2013             |         |
+vs-14-2015             |         |
+vs-8-2005              |         |
+vs-9-2008              |         |
+mingw                  |         |
