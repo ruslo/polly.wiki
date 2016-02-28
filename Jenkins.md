@@ -15,34 +15,35 @@
 ### Project
 * Open URL `http://yourjenkins/server` and choose `New Item`:
 
-![new item](https://cdn.mediacru.sh/CM6mDesZKieE.png)
+![new item][new-item]
 
 * Then `Build multi-configuration project`:
 
-![multi configuration project](https://cdn.mediacru.sh/rqTtUtDzDxFQ.png)
+![multi configuration project][multi-configuration-project]
 
 * Enter the path to your repo in `Source Code Management` section and other parameters you need.
 * Add `Clean before checkout` in `Additional Behaviours` to remove temporary directories created by CMake's previous build:
 
-![clean before checkout](https://cdn.mediacru.sh/28sFCO4ZKJFE.png)
+![clean before checkout][clean-before-checkout]
 
 * Choose when to start a build in `Build Triggers` section. For example to poll every minute (or
 something less often like once a day `H H * * *` if you're using hooks):
 
-![build triggers](https://cdn.mediacru.sh/JeaZ9m7A19AY.png)
+![build triggers][build-triggers]
 
 * In `Configuration Matrix` section add `Slaves` axis:
 
-![configuration matrix add slaves axis](https://cdn.mediacru.sh/NDkJs4tbk8JX.png)
+![configuration matrix add slaves axis][configuration-matrix-add-slaves-axis]
 
 and slaves' labels to build. E.g. if every slave marked with `linux`, `mac` or `windows` label: 
 
-![configuration matrix labels](https://cdn.mediacru.sh/dunZnV3lvbnq.png)
+![configuration matrix labels](https://cloud.githubusercontent.com/assets/4346993/13377330/f461d65a-de08-11e5-8fc6-18a503421774.png)
 
 * Add user-defined axis `TOOLCHAIN` and pick toolchains you're interested in:
 
-![user defined axis](https://cdn.mediacru.sh/KgHF4wvw9-8e.png)
-![toolchain axis](https://cdn.mediacru.sh/oaYi3VJYDVi0.png)
+![user defined axis](https://cloud.githubusercontent.com/assets/4346993/13377293/166d8d54-de07-11e5-8b8f-843d79ccfc1b.png)
+
+![toolchain list](https://cloud.githubusercontent.com/assets/4346993/13377342/91a94c4a-de09-11e5-8d69-52c0b78ad356.png)
 
 * List of toolchains (alphabetically):
 ```
@@ -73,7 +74,7 @@ xcode
 
 * and a `CONFIG` axis, like `Debug`/`Release`:
 
-![config axis](https://mediacru.sh/TbYMlITOaB6d.png)
+![config axis](https://cloud.githubusercontent.com/assets/4346993/13377208/3063b88a-de04-11e5-824e-be6dc09b04df.png)
 
 * since not every toolchain is available for every platfrom some filtering needed here.
 Filter expression for `linux`, `mac`, `windows` and toolchains:
@@ -129,7 +130,7 @@ Filter expression for `linux`, `mac`, `windows` and toolchains:
 )
 ```
 
-![combination filter](https://cdn.mediacru.sh/Qe-OTv3UFaIJ.png)
+![combination filter](https://cloud.githubusercontent.com/assets/4346993/13377207/3060e056-de04-11e5-9a25-1f07a2621367.png)
 
 ### Build Environment
 
@@ -139,7 +140,7 @@ To view the git branch name and first 6 letters of SHA1 add `Build Name`:
 #${BUILD_NUMBER} (${GIT_BRANCH} - ${GIT_REVISION, length=6})
 ```
 
-![set build name](https://cdn.mediacru.sh/WJcrjM7cCUbf.png)
+![set build name](https://cloud.githubusercontent.com/assets/4346993/13377316/4acb2f42-de08-11e5-8582-83528febaee4.png)
 
 ### Conditional Build Step
 
@@ -149,6 +150,8 @@ Every platform has it's own build step (this step is not `Execute python script`
 jenkins.py
 ```
 
+![execute-python-script](https://cloud.githubusercontent.com/assets/4346993/13377211/3083401a-de04-11e5-90e4-8fbd146a2594.png)
+
 *Notes*:
 * Add `/path/to/polly/directory/bin` to the PATH environment variable of the slave (`Jenkins` -> `nodes` -> `<Slave name>` -> `Configure` -> `Node properties` -> `Environment variables`)
 * Used `Conditional BuildStep` plugin
@@ -157,7 +160,7 @@ jenkins.py
 
 * If you do everything carefully after the build done you must see something similar to:
 
-![matrix result](https://cdn.mediacru.sh/Xxog6upKqCgV.png)
+![matrix result](https://cloud.githubusercontent.com/assets/4346993/13377324/9f3a396a-de08-11e5-9ec1-ee7159a29af0.png)
 
 ### Next
 
@@ -185,3 +188,9 @@ build.py --install --toolchain default --config Release --verbose --fwd "CMAKE_U
 * [SSH: do not forget UsePAM](http://apple.stackexchange.com/questions/34090)
 * [Java install on mac](http://stackoverflow.com/questions/19533528/installing-java-on-os-x-10-9-mavericks)
 * [Start service on mac](http://stackoverflow.com/a/13372744/2288008)
+
+[new-item]: https://cloud.githubusercontent.com/assets/4346993/13377214/3089a9fa-de04-11e5-83c6-02efa17ac82e.png
+[multi-configuration-project]: https://cloud.githubusercontent.com/assets/4346993/13377202/2fb6a17c-de04-11e5-9e55-44c4e12bb684.png
+[clean-before-checkout]: https://cloud.githubusercontent.com/assets/4346993/13377206/305db1ce-de04-11e5-85ea-de63dc22f412.png
+[build-triggers]: https://cloud.githubusercontent.com/assets/4346993/13377203/2fea3230-de04-11e5-9e89-52fbd9495f29.png
+[configuration-matrix-add-slaves-axis]: https://cloud.githubusercontent.com/assets/4346993/13377210/3067fe40-de04-11e5-9c20-980ad1e930f3.png
