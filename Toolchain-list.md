@@ -120,8 +120,10 @@ Additionally:
 (e.g. `/.../Xcode.app/.../iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator6.1.sdk/`)
 * *Note*
  * Xcode only (since Xcode 5.0.0)
- * It's not `iphoneos` or `iphonesimulator` toolchain, this toolchain designed to be used with
-[patched](https://github.com/ruslo/CMake/releases) CMake version.
+ * CMake minimum version required is 3.5
+ * `build.py --ios-multiarch` will **build** multi-architecture binary (apply `CMAKE_XCODE_ATTRIBUTE_ONLY_ACTIVE_ARCH=NO`). I.e. `armv7 armv7s arm64` instead of `armv7` only
+ * `build.py --ios-combined` will **install** combined simulator + device binary (apply `CMAKE_IOS_INSTALL_COMBINED=YES`). I.e. `armv7 i386` instead of `armv7`
+ * `build.py --ios-multiarch --ios-combined` will build multiarch binary and combine device/simulator binaries, i.e. final binary will be `i386 armv7 armv7s x86_64 arm64`
  * [Keychain unlock note](http://stackoverflow.com/a/581002/2288008)
  * `build.py` script can detect environment variables `IOS_X_Y_DEVELOPER_DIR` to set `DEVELOPER_DIR` to appropriate value, e.g. switching between `7.0` and `7.1`:
 ```
