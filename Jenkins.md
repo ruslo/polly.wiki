@@ -146,13 +146,13 @@ To view the git branch name and first 6 letters of SHA1 add `Build Name`:
 
 Every platform has it's own build step (this step is not `Execute python script` since `python3` need to be used instead of default `python`). Use `Execute shell` for Linux/Mac/Cygwin:
 ```bash
-build.py --toolchain ${TOOLCHAIN} --config ${CONFIG}
+build.py --toolchain ${TOOLCHAIN} --config ${CONFIG} --verbose --clear --test
 ```
 
 and `Execute windows batch command` for Windows:
 
 ```bash
-build.py --toolchain %TOOLCHAIN% --config %CONFIG%
+build.py --toolchain %TOOLCHAIN% --config %CONFIG% --verbose --clear --test
 ```
 
 ![execute-python-script](https://cloud.githubusercontent.com/assets/4346993/13377211/3083401a-de04-11e5-90e4-8fbd146a2594.png)
