@@ -7,7 +7,7 @@
   libcxx           | **YES** |
   clang-libstdcxx  | **YES** |
   custom-libcxx    | *no*    | Libcxx installation needed (TODO hunter?)
-  xcode            | **YES** |
+  xcode            | **YES** | (excluded, same as osx-10-9)
   osx-10-9         | **YES** |
   gcc              | **YES** |
   gcc48            | *no*    | This is linux workaround toolchain
