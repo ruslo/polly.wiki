@@ -9,7 +9,7 @@
   custom-libcxx    | *no*    | Libcxx installation needed (TODO hunter?)
   xcode            | **YES** | (excluded, same as osx-10-9)
   osx-10-9         | **YES** |
-  gcc              | **YES** |
+  gcc              | **YES** | (excluded, [same as libcxx](https://github.com/travis-ci-tester/travis-test-osx-clang-gcc-same))
   gcc48            | *no*    | This is linux workaround toolchain
   ios              | *no*    | need to install developer sertificate (use `ios-nocodesign`)
   ios-i386-armv7   | *no*    | need to install developer sertificate (use `ios-nocodesign`)
