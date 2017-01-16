@@ -97,7 +97,6 @@ Additionally:
 * Add `CMAKE_CXX_FLAGS`: `-std=c++11`
 * Include [android-toolchain](https://github.com/taka-no-me/android-cmake)
 * Check environment variable `ANDROID_NDK_xxx`. If this variable is defined set CMake `ANDROID_NDK`
-* [Android history by API level](https://en.wikipedia.org/wiki/Android_version_history#Version_history_by_API_level)
 * [Enabling On-device Developer Options](https://developer.android.com/studio/run/device.html)
 
 
