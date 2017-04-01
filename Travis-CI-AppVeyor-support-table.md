@@ -31,8 +31,7 @@
   custom-libcxx    | *no*    | Libcxx installation needed (TODO hunter?)
   xcode            | *no*    | Mac OS X only
   osx-10-9         | *no*    | Mac OS X only
-  gcc              | *no* | https://github.com/travis-ci-tester/travis-test-gcc-cxx-11
-  gcc48            | **YES** | workaround for broken `gcc`
+  gcc              | **YES** |
   ios              | *no*    | Mac OS X only
   ios-i386-armv7   | *no*    | Mac OS X only
   ios-nocodesign   | *no*    | Mac OS X only
@@ -41,7 +40,7 @@
   sanitize-address | **YES** |
   sanitize-leak    | **YES** |
   sanitize-memory  | *no* | https://github.com/travis-ci-tester/travis-test-linux-clang-memory-sanitizer
-  sanitize-thread  | **YES** |
+  sanitize-thread  | *no* | https://github.com/ruslo/hunter/issues/718#issuecomment-290610583
 
 ### Windows (AppVeyor)
 
