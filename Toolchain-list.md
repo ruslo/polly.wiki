@@ -192,4 +192,3 @@ Additionally:
 
 * Name `Linux / gcc / x86_64 / c++11 support`
 * `x86_64-pc-linux-gcc` should be in PATH
-* Tested: http://crossgcc.rts-software.org/doku.php?id=compiling_for_linux
